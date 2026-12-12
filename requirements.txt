@@ -1,0 +1,11 @@
+streamlit>=1.40
+numpy
+pandas
+matplotlib
+rasterio
+shapely
+affine
+torch>=2.4
+jupyterlab
+ipykernel
+tqdm

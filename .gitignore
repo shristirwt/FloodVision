@@ -1,0 +1,43 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Large datasets
+data/
+*.tif
+*.tiff
+*.geojson
+*.npz
+*.npy
+
+# Generated preprocessing outputs
+outputs/*
+!outputs/*.csv
+
+# Model files - keep only the required checkpoints
+models/*
+!models/best_post_unet.pth
+!models/best_weighted_post_unet.pth
+
+# Backup files
+app_old.py
+*.zip
+
+# Secrets and environment variables
+.env
+.env.*
+.streamlit/secrets.toml
+
+# System files
+.DS_Store
+Thumbs.db

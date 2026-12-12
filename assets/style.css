@@ -1,0 +1,7 @@
+[data-testid="stAppViewContainer"] .block-container {padding-top: 2.5rem; padding-bottom: 3rem; max-width: 1450px;}
+[data-testid="stMetric"] {background:#132337; border:1px solid #26415A; border-radius:12px; padding:16px; min-height:106px;}
+[data-testid="stMetricValue"] {color:#75D3FA; font-size:clamp(1.25rem,2vw,2rem);}
+[data-testid="stSidebar"] {border-right:1px solid #26415A;}
+[data-testid="stImage"] img {border-radius:9px;}
+h1 {letter-spacing:-0.035em;}
+h2,h3 {letter-spacing:-0.02em;}
